@@ -1,4 +1,4 @@
-const { defaultBoardSign, promptAsync } = require('./utils')
+const { defaultBoardSign } = require('./utils')
 
 const GAME_WIDTH = 40
 const GAME_HEIGHT = 18

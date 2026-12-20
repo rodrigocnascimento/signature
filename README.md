@@ -1,10 +1,10 @@
 # Rodrigo Nascimento
 
 <p align="center">
-  <img src="static/card.png"/>  
+  <img src="static/card.png"/>
 </p>
 
-Package que cria uma assinatura para ser exibida no terminal como um cartão pessoal. O exemplo foi baseado no repo da **Laura Esteves**
+Package que cria uma assinatura para ser exibida no terminal como um cartão pessoal. O exemplo foi baseado no repo da **[Laura Esteves](https://twitter.com/lauralesteves)**
 
 Esse projeto encontra-se disponível no site do **npm** pelo link: [rodrigocnascimento](https://www.npmjs.com/package/rodrigocnascimento)
 
