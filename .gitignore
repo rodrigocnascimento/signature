@@ -30,8 +30,6 @@ tmp
 dist
 .env
 .eslintcache
-package-lock.json
-
 *.sample
 /coverage
 

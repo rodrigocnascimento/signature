@@ -1,6 +1,6 @@
 const { promptAsync, defaultBoardSign } = require('./utils')
 
-module.exports = async function game(weaponIdx) {
+module.exports = async function jokenPo(weaponIdx) {
   const weapon = {
     1: {
       name: 'PEDRA',
@@ -62,7 +62,7 @@ module.exports = async function game(weaponIdx) {
         padding: 0,
       })
     )
-    return game()
+    return jokenPo()
   }
 
   if (userWeapon == 1 && pcWeapon == 3) {
@@ -94,7 +94,7 @@ module.exports = async function game(weaponIdx) {
   )
 
   if (retryOrExit) {
-    return game(retryOrExit)
+    return jokenPo(retryOrExit)
   } else {
     console.log(
       defaultBoardSign(

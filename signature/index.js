@@ -1,5 +1,5 @@
 const { welcome, about, version, random, work } = require('./data')
-const game = require('./game')
+const jokenpo = require('./jokenpo')
 const planeGame = require('./plane-game')
 
 async function signature(args) {
@@ -18,7 +18,7 @@ async function signature(args) {
   }
 
   if (args.g || args.game) {
-    signature = await game()
+    signature = await jokenpo()
   }
 
   if (args.p || args.plane) {

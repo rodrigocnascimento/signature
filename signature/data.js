@@ -7,7 +7,7 @@ const newline = '\n'
 function welcome() {
   const data = {
     head: {
-      key: chalk.white('         Rodrigo Nascimento | rodrigoc@pm.me'),
+      key: chalk.white('         Rodrigo Nascimento | hello@rodrigo.is-a.dev'),
       value: chalk.rgb(0, 172, 238).bold(''),
     },
     work: {
@@ -25,6 +25,10 @@ function welcome() {
     github: {
       key: chalk.rgb(250, 251, 252).bold('    GitHub:'),
       value: chalk.white('https://github.com/rodrigocnascimento'),
+    },
+    forgejo: {
+      key: chalk.rgb(250, 251, 252).bold('    Forgejo:'),
+      value: chalk.white('https://git.homelaberson.space/neosoro'),
     },
     linkedin: {
       key: chalk.rgb(14, 118, 168).bold('  LinkedIn:'),
@@ -49,6 +53,8 @@ function welcome() {
     `${data.web.key} ${data.web.value}`,
     newline,
     `${data.github.key} ${data.github.value}`,
+    newline,
+    `${data.forgejo.key} ${data.forgejo.value}`,
     newline,
     `${data.twitter.key} ${data.twitter.value}`,
     newline,

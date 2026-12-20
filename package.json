@@ -1,14 +1,14 @@
 {
   "name": "rodrigocnascimento",
   "version": "2.1.1",
-  "description": "Cartão Pessoal do Rodrigo Nascimento (@rodrigocnascimento). Esse projeto foi baseado no repo do Guilherme Esteves (@guilhermesteves)",
+  "description": "Cartão Pessoal do Rodrigo Nascimento (@rodrigocnascimento). Esse projeto foi baseado no repo da Laura Esteves (@lauralesteves)",
   "main": "main.js",
   "bin": {
     "rodrigocnascimento": "./main.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "lint": "eslint --ext .js bin --fix"
+    "lint": "eslint --ext .js ."
   },
   "repository": {
     "type": "git",
