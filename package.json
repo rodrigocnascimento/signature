@@ -1,6 +1,6 @@
 {
   "name": "rodrigocnascimento",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "description": "Cartão Pessoal do Rodrigo Nascimento (@rodrigocnascimento). Esse projeto foi baseado no repo da Laura Esteves (@lauralesteves)",
   "main": "main.js",
   "bin": {
